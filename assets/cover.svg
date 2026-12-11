@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-labelledby="title desc">
+  <title id="title">itzartf</title>
+  <desc id="desc">A dark navy banner with mint lettering and an abstract orbital illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b2c"/>
+      <stop offset="1" stop-color="#101322"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.77" cy="0.45" r="0.62">
+      <stop stop-color="#234259" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#142334" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#b4d7ed" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="card"><rect x="1" y="1" width="878" height="286" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <path d="M0 0h880v288H0z" fill="url(#bg)"/>
+    <path d="M365 0h515v288H365z" fill="url(#glow)"/>
+    <path d="M532 0h348v288H532z" fill="url(#grid)"/>
+    <g fill="none" transform="translate(705 143) rotate(-23)">
+      <circle r="108" stroke="#a8d7f0" stroke-opacity=".20" stroke-dasharray="2 7"/>
+      <circle r="85" stroke="#8ed9e4" stroke-opacity=".28"/>
+      <ellipse rx="115" ry="46" stroke="#85f4cc" stroke-width="2"/>
+      <ellipse rx="115" ry="46" transform="rotate(62)" stroke="#98acef" stroke-opacity=".7" stroke-width="1.25"/>
+      <circle cx="115" r="5" fill="#85f4cc"/>
+      <circle cx="-54" cy="-102" r="4" fill="#b1bcf4"/>
+      <path d="M-15 0h30M0-15v30" stroke="#e1fff6" stroke-width="2" stroke-linecap="round"/>
+      <circle r="4" fill="#e1fff6"/>
+    </g>
+    <g font-family="DejaVu Sans Mono, monospace">
+      <rect x="54" y="50" width="9" height="9" rx="2" fill="#85f4cc"/>
+      <text x="75" y="60" fill="#a8c9dd" font-size="15" letter-spacing="3">BUILD LOG</text>
+      <text x="54" y="240" fill="#a6b8cf" font-size="16" letter-spacing="1">AI RESEARCH / LINUX TOOLS</text>
+    </g>
+    <text x="49" y="166" fill="#effff9" font-family="DejaVu Sans, sans-serif" font-size="100" font-weight="700" letter-spacing="-5">itzartf</text>
+    <path d="M54 196h76" stroke="#85f4cc" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="878" height="286" rx="25" fill="none" stroke="#495a72" stroke-width="1.5"/>
+</svg>
